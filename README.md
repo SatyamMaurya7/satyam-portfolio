@@ -98,8 +98,8 @@ Add the same four environment variables under **Project Settings → Environment
 
 - Portfolio: [satyam-portfolio-olive.vercel.app](https://satyam-portfolio-olive.vercel.app)
 - GitHub: [@SatyamMaurya7](https://github.com/SatyamMaurya7)
-- LinkedIn: [your-linkedin-url]
-- Email: [your-email]
+- LinkedIn: [satyam-maurya](https://www.linkedin.com/in/satyam-maurya-643b48258/)
+- Email: [mauryasatyam451@gmail.com](mailto:mauryasatyam451@gmail.com)
 
 ## License
 
